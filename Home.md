@@ -18,4 +18,4 @@ This project involves:
 - Effectively using transitions and motion.
 
 ## Screenshots
-
+![Phone Home](https://github.com/semani2/Project5-AndroidNanodegree/blob/master/Screenshots/Screenshot_1484745579.png)
